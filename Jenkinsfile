@@ -2,7 +2,7 @@ pipeline {
     agent any
 
     environment {
-        DOCKER_IMAGE = "shree270398/reactds"
+        DOCKER_IMAGE = "shree270398/reactkube"
         IMAGE_TAG = "v1"
     }
 
